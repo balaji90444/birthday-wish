@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Mohini 🎂💖</title>
+    <meta name="description" content="A special birthday celebration for Mohini">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Crimson+Text:wght@400;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Balloons Background -->
+    <div id="balloons-container"></div>
+
+    <!-- Birthday Card -->
+    <div id="card-wrapper">
+        <!-- Closed Card -->
+        <div id="closed-card" class="card-container">
+            <!-- Ribbon -->
+            <div id="ribbon-container">
+                <div class="ribbon-line"></div>
+                <div id="ribbon-bow">
+                    <div class="ribbon-bow-left"></div>
+                    <div class="ribbon-bow-right"></div>
+                </div>
+            </div>
+
+            <!-- Card Front -->
+            <div class="card-front">
+                <div class="card-border"></div>
+                <div class="card-content-front">
+                    <div class="heart-container">
+                        <svg class="heart-icon" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                        </svg>
+                    </div>
+                    <h1 class="title">Happy Birthday</h1>
+                    <h2 class="name">Mohini</h2>
+                    <p class="tap-hint">Tap to open ✨</p>
+                </div>
+                <!-- Decorative corners -->
+                <div class="corner corner-tl"></div>
+                <div class="corner corner-tr"></div>
+                <div class="corner corner-bl"></div>
+                <div class="corner corner-br"></div>
+            </div>
+        </div>
+
+        <!-- Opened Card -->
+        <div id="open-card" class="card-container hidden">
+            <div class="card-open">
+                <div class="card-border-open"></div>
+                <div class="card-content-open">
+                    <div class="message-header">
+                        <h1 class="title-open">Happy Birthday, my dear friend! ♥️♥️</h1>
+                    </div>
+                    <div class="message-body">
+                        <p>I honestly don't even know where to start, except to say that I'm really, truly grateful for you. You've always had this way of making everything feel lighter just by being yourself. Your warmth, your laughter, your calm.... it all brings a kind of peace I don't find everywhere. And I admire you so much, more than I've ever said out loud.</p>
+                        
+                        <p>We met in college without even knowing how big a part we'd become in each other's lives. Somehow, we just clicked. The iconic bro-sis duo the pair everyone knew, the bond everyone noticed. And I'm still grateful for every bit of that. Even those months we stopped talking..... I won't lie, those days felt heavy. I missed you a lot even if I never admitted it. It was such a silly fight, and looking back, I just feel thankful that we found our way back.</p>
+                        
+                        <p>You've always been my bestest friend. Maybe things aren't exactly the same as before, maybe life changed us a little..... but my love, respect, and attachment to you have only grown stronger with time. I may not say it often, but you matter to me more deeply than you probably realize.</p>
+                        
+                        <p>On your birthday, I just want you to receive everything your heart quietly wishes for: success, peace, happiness, love, clarity, all of it. You deserve the best in every possible way. I hope this year gives you moments that make you feel seen, valued, and genuinely happy.</p>
+                        
+                        <p>Thank you for every laugh, every memory, every small moment that became something big. And I'm sorry for anything I ever said or did that hurt you. It was never intentional, and you've always been too special to me for that.</p>
+                        
+                        <p class="message-final">Once again, Happy Birthday! Mohini 🎂💓</p>
+                        
+                        <p class="message-closing">May your life shine bright, may your heart stay soft, and may our bond, whatever shape it takes, always stay strong and beautiful.</p>
+                    </div>
+                    <!-- Decorative hearts -->
+                    <svg class="deco-heart deco-heart-1" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                    </svg>
+                    <svg class="deco-heart deco-heart-2" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                    </svg>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Audio -->
+    <audio id="birthday-song" preload="auto">
+        <source src="birthday-song.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- Confetti Library -->
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.2/dist/confetti.browser.min.js"></script>
+    
+    <!-- Main Script -->
+    <script src="script.js"></script>
+</body>
+</html>
